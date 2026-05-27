@@ -18,22 +18,22 @@ setup(
     #this approach automatically finds out all directories (packages) - those must contain a file named __init__.py (can be empty)
     packages=find_packages(), #include/exclude arguments take * as wildcard, . for any sub-package names
     install_requires=[
-        'azure-core==1.26.2',
+        'azure-core==1.38.0',
         'azure-storage-blob==12.14.1',
         'azure-storage-file-datalake==12.9.1',
-        'certifi==2022.12.7',
+        'certifi==2024.7.4',
         'cffi==1.15.1',
         'charset-normalizer==3.0.1',
-        'cryptography==39.0.1',
-        'idna==3.4',
+        'cryptography==46.0.7',
+        'idna==3.15',
         'isodate==0.6.1',
         'msrest==0.7.1',
         'oauthlib==3.2.2',
         'pycparser==2.21',
-        'requests==2.28.2',
+        'requests==2.33.0',
         'requests-oauthlib==1.3.1',
         'six==1.16.0',
         'typing-extensions==4.4.0',
-        'urllib3==1.26.14'
+        'urllib3==2.7.0'
         ],
 )
